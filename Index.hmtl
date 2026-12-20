@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Trupti - Front-End Developer</title>
+<style>
+body{margin:0;font-family:sans-serif;background:#0f172a;color:white;text-align:center}
+header{padding:60px 20px}
+h1{font-size:45px}
+h1 span{color:#38bdf8}
+p{color:#cbd5e1;font-size:18px}
+.btn{background:#38bdf8;color:white;padding:12px 25px;border-radius:25px;text-decoration:none;display:inline-block;margin:10px}
+.box{background:white;color:black;padding:20px;border-radius:15px;margin:20px auto;max-width:600px;text-align:left}
+.box h3{color:#0ea5e9}
+.skill{display:inline-block;background:#e0f2fe;padding:8px 15px;border-radius:20px;margin:5px}
+</style>
+</head>
+<body>
+<header>
+<h1>Hi, I'm <span>Trupti</span></h1>
+<p>Front-End Developer | React.js | JavaScript | TypeScript</p>
+<p>Fresher focused on building responsive, clean and user-friendly websites.</p>
+<a class="btn" href="https://www.linkedin.com/in/trupti-g-35b6b9370">LinkedIn</a>
+<a class="btn" href="https://github.com/Trupti-g">GitHub</a>
+</header>
+<div class="box">
+<h3>About Me</h3>
+<p>I am a Front-End Developer fresher with background in Computer Vision & Machine Learning. I love building beautiful websites.</p>
+</div>
+<div class="box">
+<h3>Skills</h3>
+<span class="skill">HTML5</span>
+<span class="skill">CSS3</span>
+<span class="skill">JavaScript</span>
+<span class="skill">TypeScript</span>
+<span class="skill">React.js</span>
+<span class="skill">Tailwind CSS</span>
+<span class="skill">Git & GitHub</span>
+</div>
+<div class="box">
+<h3>Projects</h3>
+<p><b>1. Portfolio Website</b> - Personal portfolio</p>
+<p><b>2. Weather App</b> - Live weather using API</p>
+<p><b>3. To-Do List</b> - Task manager</p>
+</div>
+</body>
+</html>
