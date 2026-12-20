@@ -3,62 +3,56 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Trupti - Front-End Developer</title>
+<title>My To-Do App</title>
 <style>
-  *{margin:0;padding:0;box-sizing:border-box}
-  body{font-family:Arial;background:#f5f5f5;color:#333}
-  header{background:linear-gradient(135deg,#667eea,#764ba2);color:white;text-align:center;padding:60px 20px}
-  header h1{font-size:40px;margin-bottom:10px}
-  header p{font-size:19px;opacity:0.9}
-  .btn{display:inline-block;background:white;color:#667eea;padding:12px 25px;border-radius:25px;text-decoration:none;font-weight:bold;margin-top:20px}
-  .section{max-width:800px;background:white;margin:20px auto;padding:30px;border-radius:15px;box-shadow:0 5px 15px rgba(0,0,0,0.1)}
-  h2{color:#667eea;margin-bottom:15px}
-  .skills span{display:inline-block;background:#eee;padding:8px 15px;border-radius:20px;margin:5px}
-  .project{background:#f9f9f9;padding:20px;border-radius:12px;margin-bottom:15px;border-left:4px solid #667eea}
-  .project a{color:#667eea;font-weight:bold;text-decoration:none}
-  footer{text-align:center;padding:20px;color:#777}
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { font-family: Arial; background: linear-gradient(135deg, #667eea, #764ba2); min-height: 100vh; padding: 20px; }
+  .box { max-width: 500px; background: white; margin: 50px auto; padding: 30px; border-radius: 15px; box-shadow: 0 10px 30px rgba(0,0,0,0.2); }
+  h1 { text-align: center; color: #667eea; margin-bottom: 20px; font-size: 28px; }
+  .input-row { display: flex; gap: 10px; margin-bottom: 20px; }
+  input { flex: 1; padding: 13px; font-size: 17px; border: 2px solid #ddd; border-radius: 10px; outline: none; }
+  input:focus { border-color: #667eea; }
+  button { background: #667eea; color: white; border: none; padding: 13px 20px; border-radius: 10px; font-size: 17px; cursor: pointer; }
+  ul { list-style: none; }
+  li { background: #f5f5f5; padding: 14px; border-radius: 10px; margin-bottom: 10px; font-size: 18px; display: flex; justify-content: space-between; align-items: center; }
+  li.done { text-decoration: line-through; opacity: 0.6; background: #e8f5e9; }
+  li span { cursor: pointer; flex: 1; }
+  .del { background: #ff5252; padding: 6px 12px; font-size: 14px; margin-left: 10px; }
+  .back { display: block; text-align: center; margin-top: 20px; color: #667eea; text-decoration: none; font-size: 16px; }
 </style>
 </head>
 <body>
-
-<header>
-  <h1>Hi, I'm Trupti 👋</h1>
-  <p>Front-End Developer | HTML, CSS & JavaScript</p>
-  <a class="btn" href="#projects">View My Work</a>
-</header>
-
-<div class="section">
-  <h2>About Me</h2>
-  <p> i am Front-End Developer. i like to make responsive websites.</p>
-</div>
-
-<div class="section">
-  <h2>My Skills</h2>
-  <div class="skills">
-    <span>HTML</span><span>CSS</span><span>JavaScript</span><span>GitHub</span><span>Responsive Design</span>
+<div class="box">
+  <h1>✅ My To-Do List</h1>
+  <div class="input-row">
+    <input id="taskInput" type="text" placeholder="Write a new task...">
+    <button onclick="addTask()">Add</button>
   </div>
+  <ul id="taskList"></ul>
+  <a class="back" href="index.html">← Back to Portfolio</a>
 </div>
 
-<div class="section" id="projects">
-  <h2>My Projects</h2>
-  <div class="project">
-    <h3>✅ To-Do App</h3>
-    <p>Task Add, Complete & Delete possible. i have used  html, CSS & JavaScript.</p><br>
-    <a href="todo.html">View Live →</a>
-  </div>
-  <div class="project">
-    <h3>🌐 My Portfolio</h3>
-    <p>i have made it</p><br>
-    <a href="index.html">View Live →</a>
-  </div>
-</div>
+<script>
+  function addTask() {
+    let input = document.getElementById("taskInput");
+    let text = input.value.trim();
+    if (text === "") { alert("Please write a task first!"); return; }
 
-<div class="section">
-  <h2>Contact Me</h2>
-  <p>Contact me on LinkedIn !</p>
-</div>
+    let li = document.createElement("li");
+    let span = document.createElement("span");
+    span.textContent = text;
+    span.onclick = function() { li.classList.toggle("done"); };
 
-<footer>Made with ❤️ by Trupti</footer>
+    let delBtn = document.createElement("button");
+    delBtn.textContent = "Delete";
+    delBtn.className = "del";
+    delBtn.onclick = function() { li.remove(); };
 
+    li.appendChild(span);
+    li.appendChild(delBtn);
+    document.getElementById("taskList").appendChild(li);
+    input.value = "";
+  }
+</script>
 </body>
 </html>
