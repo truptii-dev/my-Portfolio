@@ -1,48 +1,64 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Trupti - Front-End Developer</title>
 <style>
-body{margin:0;font-family:sans-serif;background:#0f172a;color:white;text-align:center}
-header{padding:60px 20px}
-h1{font-size:60px}
-h1 span{color:#38bdf8}
-p{color:#cbd5e1;font-size:18px}
-.btn{background:#38bdf8;color:black;padding:12px 25px;border-radius:25px;text-decoration:none;display:inline-block;margin:10px}
-.box{background:black;color:black;padding:20px;border-radius:15px;margin:20px auto;max-width:600px;text-align:left}
-.box h3{color:#0ea5e9}
-.skill{display:inline-block;background:#e0f2fe;padding:8px 15px;border-radius:20px;margin:5px}
-  p {
-  font-size: 30px;
-  line-height: 1.7;
-}
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{font-family:Arial;background:#f5f5f5;color:#333}
+  header{background:linear-gradient(135deg,#667eea,#764ba2);color:white;text-align:center;padding:60px 20px}
+  header h1{font-size:40px;margin-bottom:10px}
+  header p{font-size:19px;opacity:0.9}
+  .btn{display:inline-block;background:white;color:#667eea;padding:12px 25px;border-radius:25px;text-decoration:none;font-weight:bold;margin-top:20px}
+  .section{max-width:800px;background:white;margin:20px auto;padding:30px;border-radius:15px;box-shadow:0 5px 15px rgba(0,0,0,0.1)}
+  h2{color:#667eea;margin-bottom:15px}
+  .skills span{display:inline-block;background:#eee;padding:8px 15px;border-radius:20px;margin:5px}
+  .project{background:#f9f9f9;padding:20px;border-radius:12px;margin-bottom:15px;border-left:4px solid #667eea}
+  .project a{color:#667eea;font-weight:bold;text-decoration:none}
+  footer{text-align:center;padding:20px;color:#777}
 </style>
 </head>
 <body>
-<header>
-<h1>Hi, I'm <span>Trupti</span></h1>
-<p>Front-End Developer | React.js | JavaScript | TypeScript</p>
-<p>Fresher focused on building responsive, clean and user-friendly websites.</p>
-<a class="btn" href="https://www.linkedin.com/in/trupti-g-35b6b9370">LinkedIn</a>
-<a class="btn" href="https://github.com/Trupti-g">GitHub</a>
-</header>
-<div class="box">
-<h3>About Me</h3>
-<p>I am a Front-End Developer fresher with background in Computer Vision & Machine Learning. I love building beautiful websites.</p>
-</div>
-<div class="box">
-<h3>Skills</h3>
-<span class="skill">HTML5</span>
-<span class="skill">CSS3</span>
-<span class="skill">JavaScript</span>
-<span class="skill">TypeScript</span>
-<span class="skill">React.js</span>
-<span class="skill">Tailwind CSS</span>
-<span class="skill">Git & GitHub</span>
-</div>
-<div class="box">
-<h3>Projects</h3>
-<p><b>1. Portfolio Website</b> - Personal portfolio</p>
-<p><b>2. Weather App</b> - Live weather using API</p>
-<p><b>3. To-Do List</b> - Task manager</p>
 
+<header>
+  <h1>Hi, I'm Trupti 👋</h1>
+  <p>Front-End Developer | HTML, CSS & JavaScript</p>
+  <a class="btn" href="#projects">View My Work</a>
+</header>
+
+<div class="section">
+  <h2>About Me</h2>
+  <p>Mi Front-End Developer aahe. Mala sundar ani responsive websites banvayla avadtat. Mi HTML, CSS ani JavaScript shikat aahe ani Projects banvat aahe.</p>
+</div>
+
+<div class="section">
+  <h2>My Skills</h2>
+  <div class="skills">
+    <span>HTML</span><span>CSS</span><span>JavaScript</span><span>GitHub</span><span>Responsive Design</span>
+  </div>
+</div>
+
+<div class="section" id="projects">
+  <h2>My Projects</h2>
+  <div class="project">
+    <h3>✅ To-Do App</h3>
+    <p>Task Add, Complete & Delete karata yete. HTML, CSS & JavaScript vaprun banavli.</p><br>
+    <a href="todo.html">View Live →</a>
+  </div>
+  <div class="project">
+    <h3>🌐 My Portfolio</h3>
+    <p>Ha Portfolio swata mi banavla aahe.</p><br>
+    <a href="index.html">View Live →</a>
+  </div>
+</div>
+
+<div class="section">
+  <h2>Contact Me</h2>
+  <p>LinkedIn var mala connect kara!</p>
+</div>
+
+<footer>Made with ❤️ by Trupti</footer>
+
+</body>
+</html>
